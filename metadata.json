@@ -1,0 +1,6 @@
+{
+  "name": "AurumQuant XAU/USD",
+  "description": "Automated XAU/USD algorithmic scalping workstation powered by Exness Trader API, 1% equity risk sizing, and online mathematical market learning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
